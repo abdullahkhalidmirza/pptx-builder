@@ -1,12 +1,20 @@
 {
   "name": "pptx-builder",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Generate PPTX files from JS scripts using AI",
   "main": "index.js",
   "bin": {
     "pptx-builder": "./index.js"
   },
-  "keywords": ["powerpoint", "pptx", "cli", "ai", "pptxgenjs", "presentation", "generator"],
+  "keywords": [
+    "powerpoint",
+    "pptx",
+    "cli",
+    "ai",
+    "pptxgenjs",
+    "presentation",
+    "generator"
+  ],
   "author": "Abdullah Khalid Mirza <abdullahkhalidmirza.com>",
   "license": "MIT",
   "homepage": "https://abdullahkhalidmirza.com",
