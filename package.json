@@ -4,7 +4,7 @@
   "description": "Generate PPTX files from JS scripts using AI",
   "main": "index.js",
   "bin": {
-    "pptx-builder": "./index.js"
+    "pptx-builder": "index.js"
   },
   "keywords": [
     "powerpoint",
@@ -20,7 +20,7 @@
   "homepage": "https://abdullahkhalidmirza.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/abdullahkhalidmirza/pptx-builder.git"
+    "url": "git+https://github.com/abdullahkhalidmirza/pptx-builder.git"
   },
   "dependencies": {
     "pptxgenjs": "^3.12.0"
