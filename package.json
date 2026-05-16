@@ -1,0 +1,14 @@
+{
+  "name": "pptx-builder",
+  "version": "1.0.0",
+  "description": "Generate PPTX files from JS scripts",
+  "main": "index.js",
+  "bin": {
+    "pptx-builder": "./index.js"
+  },
+  "author": "Abdullah Khalid Mirza",
+  "license": "MIT",
+  "dependencies": {
+    "pptxgenjs": "^3.12.0"
+  }
+}
